@@ -95,7 +95,7 @@
 }
 
 .navbar__links:hover {
-    color: #f77062;
+    color: #fff;
     transition: all 0.3s ease;
 }
 
@@ -207,11 +207,11 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-color: #eaffe8;
 }
 
 .main {
-    flex: 1;
-    background-color: #bee4a6;
+    background-color: #eaffe8;
 }
 
 .main__container {
@@ -221,7 +221,7 @@ body {
     justify-content: center;
     margin: 0 auto;
     height: 90hv;
-    background-color: #bee4a6;
+    background-color: #eaffe8;
     z-index: 1;
     width: 100%;
     max-width: 1300px;
@@ -229,7 +229,7 @@ body {
 }
 
 .main__content h1 {
-    font-size: 3rem;
+    font-size: 2rem;
     background-color: #444;
     background-size: 100%;
     -webkit-background-clip: text;
@@ -249,5 +249,40 @@ body {
     margin-top: 1rem;
     font-size: 1rem;
     font-weight: 700;
-    color: #444
+    color: #444;
+    height: 6rem;
+}
+
+.mediabox {
+    background: #eaffe8;
+    padding-bottom: 3rem;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+    flex: 1;
+}
+
+.mediabox__container {
+    display: inline-block;
+    background: #49a568;
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+}
+
+.mediabox__container h3 {
+    font-size: 3rem;
+    background-color: #444;
+    background-size: 100%;
+    height: auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.media__links a {
+    text-decoration: none;
+}
+
+.media__links {
+    list-style: none;
 }
