@@ -6,8 +6,8 @@
 }
 
 .navbar {
-    background: #8bc0ef;
-    height: 80px;
+    background: rgba(10, 64, 112, 0.7);
+    height: 84px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,12 +15,13 @@
     position: sticky;
     top: 0;
     z-index: 999;
+    border-bottom: 4px solid #222;
 }
 
 .navbar__container {
     display: flex;
     justify-content: space-between;
-    height: 80px;
+    height: 84px;
     z-index: 1 ;
     width: 100%;
     max-width: 1300px;
@@ -29,7 +30,7 @@
 }
 
 #navbar__logo {
-    background-color: #444;
+    background-color: #cccccc;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     display: flex;
@@ -53,11 +54,11 @@
 }
 
 .navbar__item {
-    height: 80px;
+    height: 84px;
 }
 
 .navbar__links {
-    color: #444;
+    color: #cccccc;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -207,30 +208,35 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: #eaffe8;
+    background-image: url("images/satinweave.png");
+    background-size: 240px 240px
+}
+
+.center__column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    background: rgba(60, 60, 60, 0.8);
+    border-left: 3px solid #222;
+    border-right: 3px solid #222;
 }
 
 .main {
-    background-color: #eaffe8;
-}
-
-.main__container {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     justify-content: center;
-    margin: 0 auto;
     height: 90hv;
-    background-color: #eaffe8;
     z-index: 1;
-    width: 100%;
-    max-width: 1300px;
     padding: 0 50px;
 }
 
 .main__content h1 {
     font-size: 2rem;
-    background-color: #444;
+    background-color: #cccccc;
     background-size: 100%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -238,7 +244,7 @@ body {
 
 .main__content h2 {
     font-size: 4rem;
-    background-color: #444;
+    background-color: #cccccc;
     background-size: 100%;
     height: auto;
     -webkit-background-clip: text;
@@ -249,18 +255,14 @@ body {
     margin-top: 1rem;
     font-size: 1rem;
     font-weight: 700;
-    color: #444;
+    color: #cccccc;
     height: 6rem;
 }
 
+/* Media Box Section CSS */
 .mediabox {
-    background: #eaffe8;
     padding-bottom: 3rem;
-    width: 100%;
-    max-width: 1300px;
-    margin: 0 auto;
     padding: 0 50px;
-    flex: 1;
 }
 
 .mediabox__container {
@@ -268,11 +270,12 @@ body {
     background: #49a568;
     padding: 1.5rem 2rem;
     border-radius: 8px;
+    border: 5px solid #222
 }
 
 .mediabox__container h3 {
     font-size: 3rem;
-    background-color: #444;
+    background-color: #333;
     background-size: 100%;
     height: auto;
     -webkit-background-clip: text;
