@@ -2,10 +2,6 @@
 ---
 @import "minima";
 
-.rules {
-  font-family: Arial, Helvetica, sans-serif;
-  counter-reset: sec;
-}
 
 .rules h1 {
   counter-increment: sec;

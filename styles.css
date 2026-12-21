@@ -1,3 +1,37 @@
+@font-face {
+    font-family: "Coustard";
+    src: url("fonts/Coustard-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Coustard";
+    src: url("fonts/Coustard-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Solway";
+    src: url("fonts/Solway-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Solway";
+    src: url("fonts/Coustard-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+html {
+    background-color: #275050;
+    background-image: url("images/satinweave_coarse.png");
+    background-size: 240px 240px;
+}
+
 * {
     box-sizing: border-box;
     margin:0;
@@ -55,6 +89,14 @@
 
 .navbar__item {
     height: 84px;
+}
+
+.navbar__item s {
+    font-family: "Coustard", Georgia, serif; font-weight: 900;
+}
+
+.navbar__btn s {
+    font-family: "Coustard", Georgia, serif; font-weight: 900;
 }
 
 .navbar__links {
@@ -120,7 +162,10 @@
         top: -1000px;
         opacity: 0;
         transition: all 0.5s ease;
-        height: 50vh;
+        height: auto;
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
         z-index: -1;
         background: #131313;
     }
@@ -131,7 +176,10 @@
         opacity: 1;
         transition: all 0.5s ease;
         z-index: 99;
-        height: 50vh;
+        height: auto;
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
         font-size: 1.6rem;
     }
 
@@ -208,8 +256,6 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-image: url("images/satinweave_coarse.png");
-    background-size: 240px 240px
 }
 
 .center__column {
@@ -242,6 +288,7 @@ body {
     background-size: 100%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    font-family: "Coustard", Georgia, serif; font-weight: 900;
 }
 
 .main__content h2 {
@@ -251,6 +298,7 @@ body {
     height: auto;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    font-family: "Coustard", Georgia, serif; font-weight: 900;
 }
 
 .main__content p {
@@ -259,6 +307,7 @@ body {
     font-weight: 700;
     color: #cccccc;
     height: 6rem;
+    font-family: "Solway", Georgia, serif;
 }
 
 /* Media Box Section CSS */
@@ -282,10 +331,12 @@ body {
     height: auto;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    font-family: "Coustard", Georgia, serif; font-weight: 900;
 }
 
 .media__links a {
     text-decoration: none;
+    font-family: "Solway", Georgia, serif;
 }
 
 .media__links {
