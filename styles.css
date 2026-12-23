@@ -27,21 +27,20 @@
 }
 
 html {
-    background-color: #fbf5ee;
+    background-color: #ffedcd;
     background-image: url("images/satinweave_light.png");
-    background-size: 240px 240px;
+    background-size: 200px 200px;
 }
 
 * {
     box-sizing: border-box;
-    margin:0;
-    padding:0;
-    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
 .navbar {
     background: #ffedcd;
-    height: 84px;
+    height: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -77,7 +76,9 @@ html {
 #logo__img {
     height: 80px;
     width: auto;
-    margin: 0.75rem;
+    border-radius: 10px;
+    border: 3px solid #fbf5ee;
+    padding: 5px;
 }
 
 .navbar__menu {
