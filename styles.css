@@ -286,6 +286,12 @@ body {
     padding: 0 50px;
 }
 
+.main__content img {
+    width: 500px;
+    height: auto;
+    padding-left: 40px;
+}
+
 .main__content h1 {
     font-size: 2rem;
     background-color: #7ca0e9;
@@ -293,6 +299,8 @@ body {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-family: "Coustard", Georgia, serif; font-weight: 900;
+    padding-top: 70px;
+    padding-left: 125px;
 }
 
 .main__content h2 {
@@ -309,15 +317,17 @@ body {
     margin-top: 1rem;
     font-size: 1rem;
     font-weight: 700;
-    color: #e93a2e;
+    color: #4e0f0f;
     height: 6rem;
     font-family: "Solway", Georgia, serif;
+    padding-left: 125px;
 }
 
 /* Media Box Section CSS */
 .mediabox {
     padding-bottom: 3rem;
     padding: 0 50px;
+    padding-left: 90px;
 }
 
 .mediabox__container {
